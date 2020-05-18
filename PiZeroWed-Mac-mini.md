@@ -4,14 +4,14 @@
 
 \
 \
-Our venerable Late 2005 G4 Mac mini died in a thunderstorm, but happilly internal CD/DVD drive was safe: \
-what a great opportunity to have a perfect housing for a first tiny-radioCD build!
+Our venerable Late 2005 G4 Mac mini died in a thunderstorm, but by chance internal CD/DVD drive was safe: \
+what a great opportunity to have a perfect housing for a first **tiny-radioCD** build!
 
-Let's take it all apart, remove motherboard and stuff, just keep DVD Drive, plastic bezel, and stuck-in a tiny PiZeroW as the new mainboard.
+Let's take it all apart, remove motherboard and stuff, just keep DVD Drive, plastic bezel mount, and stuck-in a tiny PiZeroW as its new mainboard.
 We just need:
-- **PATA to USB board** to adapt DVD drive (or slim SATA to USB depending on your drive)
-- **USB OTG Y cable** for connect PI with then now-USB DVD drive and power source
-- 2 pairs of wires to refactor Power ON/OFF button and unit's front activity LED
+- **PATA to USB board** to convert DVD drive interface to USB (or slim SATA to USB depending on your drive)
+- **USB OTG Y cable** to connect PI with the now-USB DVD drive, and power source
+- 2 pairs of wires to refactor Power ON/OFF button (green), and unit's front activity LED (red/black)
 - a decent **2.1A/5v power source** with micro USB cable (cable must be capable to draw over 2A !...)
 \
 \
