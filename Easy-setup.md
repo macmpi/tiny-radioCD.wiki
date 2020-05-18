@@ -1,8 +1,6 @@
 While initial (or post-updates) setup/customizations can done via command-line over console or ssh, a more user-friendly option is provided thanks to editable configuration directory in `/etc/tiny-radioCD`.
 
 This directory will be process and settings applied automatically at startup.\
-As settings are persistent across restarts, it is recommended to remove (or move elsewhere in a sub-directory) once applied, in order to expedite following startup time.
-Some settings may be reset after an update, so restoring custom content can be done by re-enabling files previously moved.
 
 This directory may not exists by default (if you build your own image), but can be created if need be.\
 In some pre-made images this directory may actually be symlinked to a more accessible destination for end-user.\
@@ -11,6 +9,9 @@ On Pi it would be in `_tiny-radioCD` directory at root of SD card in FAT32 parti
 This directory may contain:
 - [`tiny-radioCD.conf`](https://github.com/macmpi/tiny-radioCD/blob/master/tiny-radioCD.conf) file to setup wifi network, and pair Bluettooh devices
 - some additional optional customization files (.m3u Playlists, system tones, Remotes.map, mpd.conf, GLOBALS)
+
+As settings are persistent across restarts, it is recommended to remove (or move elsewhere in a sub-directory) once applied, in order to expedite following startup time.
+Some settings may be reset after an update, so restoring custom content can be done by re-enabling files previously moved.
 
 
 ## [tiny-radioCD.conf](https://github.com/macmpi/tiny-radioCD/blob/master/tiny-radioCD.conf)
