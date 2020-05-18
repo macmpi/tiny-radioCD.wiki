@@ -11,7 +11,7 @@ This directory may contain:
 - some additional optional customization files (.m3u Playlists, system tones, Remotes.map, mpd.conf, GLOBALS)
 
 As settings are persistent across restarts, it is recommended to remove (or move elsewhere in a sub-directory) once applied, in order to expedite following startup time.
-Some settings may be reset after an update, so restoring custom content can be done by re-enabling files previously moved.
+Some settings may be reset after an Update, so restoring custom content can be done by re-enabling files previously moved.
 
 
 ## [tiny-radioCD.conf](https://github.com/macmpi/tiny-radioCD/blob/master/tiny-radioCD.conf)
@@ -26,14 +26,14 @@ Old settings are not removed. This allows to move tiny-radioCD device in differe
 
 Please respect fields formats as described in [sample file](https://github.com/macmpi/tiny-radioCD/blob/master/tiny-radioCD.conf), and enter settings between double-quotes ""\
 \
-Settings in this file survive updates: no need to re-apply after an update.
+Settings in this file survive Updates: no need to re-apply after an Update.
 
 ## Other customization files
 Those files may be added within the same folder as where tiny-radioCD.conf resides.\
 Their settings may be replaced by Updates, so you may want to set them again.
 
 #### Custom Playlist
-You may add some own custom .m3u playlists. Only Radios.m3u playlist may be reset at restart.
+You may add some own custom .m3u playlists. Only Radios.m3u playlist may be reset after Update.
 
 #### Custom Remote key mapping
 You may change your bluetooth remote key mapping to your preference.\
