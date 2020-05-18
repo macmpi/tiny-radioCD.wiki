@@ -18,7 +18,8 @@ We just need:
 \
 ![open view](https://github.com/macmpi/tiny-radioCD/wiki/images/openview.jpg)
 Despite all internal metal frames (could be removed eventually), PizeroW Bluetooth & wifi antenna offer quite decent performance.
-\
+
+
 \
 Adding the following to `usercfg.txt` enables PowerON/OFF button and external Activity LED:
 ```
@@ -27,7 +28,6 @@ dtoverlay=gpio-shutdown
 # External activity LED on GPIO 21
 dtparam=act_led_gpio=21
 ```
-\
 \
 Pairing a cheap Bluetooth remote such as original Amazon FireTV (or clones) makes a very compelling overall tiny-radioCD unit.\
 If Wifi is available, a mpc client such as [MaximumMPD](https://github.com/rbackhouse/MaximumMPD) on iOS adds-in fine complementary UI to the mix!\
