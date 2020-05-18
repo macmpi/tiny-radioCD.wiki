@@ -1,6 +1,7 @@
-**tiny-radioCD** just needs to be connected to speakers to listen music.
+**tiny-radioCD** just needs to be connected to speakers so that you can listen to music.\
+Should you have a wired default soundcard (HDMI-out or built-in speakers for instance), **tiny-radioCD** will just play music as it finishes starting-up.
 
-If you use Bluetooth speakers you first need to pair with at least.\
+If you use Bluetooth speakers, you first need to pair with it.\
 Please check [easy-setup](https://github.com/macmpi/tiny-radioCD/wiki/Easy-setup) page to pair via config file, or choose to pair via command-line with `bluetoothctl`.\
 You may also pair with bluetooth remotes, or connect a keyboard.
 
