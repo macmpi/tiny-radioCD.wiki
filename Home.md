@@ -29,13 +29,13 @@ Other functions may be available with Bluetooth remote control (Switch playlists
 Check remote mapping, or adjust it to your own preference.
 
 ## Operating with a mpc client:
-If connected to a wifi network (see easy-setup) you may use a mpc client from your phone, tablet, PC.\
+If connected to a wifi network (see [easy-setup](https://github.com/macmpi/tiny-radioCD/wiki/Easy-setup)) you may use a mpc client from your phone, tablet, PC.\
 Such application UI will allow to fully operate the player, manipulate playlists, etc.\
 In Files section you will see a --Menu-- folder: it contains some additional functions such as Restart, Poweroff, Update, etc...
 
 
 _**Note:**_ **Update** function pulls the latest code from Github Master branch, applies it and restarts **tiny-radioCD**.\
-While wifi settings and paired devices will be kept, some other customized settings may need to be re-applied (check easy-setup).
+While wifi settings and paired devices will be kept, some other customized settings may need to be re-applied (check [easy-setup](https://github.com/macmpi/tiny-radioCD/wiki/Easy-setup)).
 
 
 
