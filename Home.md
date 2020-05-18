@@ -5,9 +5,9 @@ Please check [easy-setup](https://github.com/macmpi/tiny-radioCD/wiki/Easy-setup
 You may also pair with bluetooth remotes, or connect a keyboard.
 
 ## Basic operations:
-Once paired, **tiny-radioCD** will either play inserted AudioCD or pre-defined web Radios (if network is available) at startup.
-**Play/Pause, Next, Previous** keys will naturally operate the player as expected.
-CD will always take precedence: inserting a new CD will start playing it in sequence.
+Once paired, **tiny-radioCD** will either play inserted AudioCD or pre-defined web Radios at startup (if network is available).\
+**Play/Pause, Next, Previous** keys will naturally operate the player as expected.\
+CD will always take precedence: inserting a new CD will start playing it in sequence.\
 **tiny-radioCD** will loop playlists by default.
 
 You may pair several bluetooth speakers/headphones or car systems.\
@@ -15,7 +15,8 @@ By default **tiny-radio-CD** will try to re-use last-used speaker if available.\
 If not available it will switch to first known available speaker.
 
 #### Switching speakers:
-Should you wish to switch to another paired turned-on speaker, you may hit **Play/Pause twice** rapidly (in less than 1 second). **tiny-radioCD** will then try to connect to another known speaker.\
+Should you wish to switch to another paired turned-on speaker, you may hit **Play/Pause twice** rapidly (in less than 1 second).\
+**tiny-radioCD** will then try to connect to another known speaker.
 
 #### Ejecting CDs:
 Hitting **Play/Pause** and then quickly **Next** (in less than 1 second) will eject CD
@@ -29,9 +30,9 @@ Other functions may be available with Bluetooth remote control (Switch playlists
 Check remote mapping, or adjust it to your own preference.
 
 ## Operating with a mpc client:
-If connected to a wifi network (see [easy-setup](https://github.com/macmpi/tiny-radioCD/wiki/Easy-setup)) you may use a mpc client from your phone, tablet, PC.\
-Such application UI will allow to fully operate the player, manipulate playlists, etc.\
-In Files section you will see a --Menu-- folder: it contains some additional functions such as Restart, Poweroff, Update, etc...
+If connected to a wifi network (see [easy-setup](https://github.com/macmpi/tiny-radioCD/wiki/Easy-setup)) you may use a mpc client application from your phone, tablet, PC.\
+Such application UI will allow to fully operate the player, manipulate playlists, etc...\
+In Files section you will notice a **--Menu--** folder: it contains some additional functions such as Restart, Poweroff, Update, etc...
 
 
 _**Note:**_ **Update** function pulls the latest code from Github Master branch, applies it and restarts **tiny-radioCD**.\
