@@ -32,4 +32,3 @@ dtparam=act_led_gpio=21
 Pairing a cheap Bluetooth remote such as original Amazon FireTV (or clones) makes a very compelling overall tiny-radioCD unit.\
 If Wifi is available, a mpc client such as MaximumMPD on iOS adds-in fine complementary UI to the mix!
 <img align="left" height="250" src="https://github.com/macmpi/tiny-radioCD/wiki/images/s-l400.jpg">
-\
