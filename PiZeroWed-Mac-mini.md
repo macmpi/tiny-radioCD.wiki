@@ -4,7 +4,7 @@
 
 \
 \
-Our venerable Late 2005 G4 Mac mini died in a thunderstorm, but by chance internal CD/DVD drive was safe: \
+Our venerable Late 2005 G4 Mac mini died in a thunderstorm, but by chance internal CD/DVD drive was fine: \
 what a great opportunity to have a perfect housing for a first **tiny-radioCD** build!
 
 Let's take it all apart, remove motherboard and stuff, just keep DVD Drive, plastic bezel mount, and stuck-in a tiny PiZeroW as its new mainboard.
