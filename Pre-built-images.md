@@ -1,4 +1,4 @@
-`mkimage` script builds image for a target platform.\
+`mkimage` script natively builds image for the target platform it runs on.\
 It adds an `admin` account with `tiny-radioCD` password (change it!) which can connect over SSH.\
 `root` account has an empty password (set one!), and can only log into console.
 
