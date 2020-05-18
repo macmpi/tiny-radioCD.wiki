@@ -23,7 +23,7 @@ Should you wish to switch to another paired turned-on speaker, you may hit **Pla
 Hitting **Play/Pause** and then quickly **Next** (in less than 1 second) will eject CD
 
 #### Turning OFF:
-Hitting **Play/Pause** and then quickly **Previous** (in less than 1 second) will power-OFF tiny-radioCD
+Hitting **Play/Pause** and then quickly **Previous** (in less than 1 second) will power-OFF **tiny-radioCD**.
 
 
 ## Advanced operations:
@@ -31,7 +31,7 @@ Other functions may be available with Bluetooth remote control (Switch playlists
 Check remote mapping, or adjust it to your own preference.
 
 ## Operating with a mpc client:
-If connected to a wifi network (see [easy-setup](https://github.com/macmpi/tiny-radioCD/wiki/Easy-setup)) you may use a mpc client application from your phone, tablet, PC.\
+If connected to a LAN network (see [easy-setup](https://github.com/macmpi/tiny-radioCD/wiki/Easy-setup)) you may use a mpc client application from your phone, tablet, PC.\
 Such application UI will allow to fully operate the player, manipulate playlists, etc...\
 In Files section you will notice a **--Menu--** folder: it contains some additional functions such as Restart, Poweroff, Update, etc...
 
