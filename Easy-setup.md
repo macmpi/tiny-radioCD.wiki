@@ -1,10 +1,10 @@
 While initial (or post-updates) setup/customizations can done via command-line over console or ssh, a more user-friendly option is provided thanks to editable configuration directory in `/etc/tiny-radioCD`.
 
-This directory will be process and settings applied automatically at startup.\
+This directory will be process and settings applied automatically at startup.
 
-This directory may not exists by default (if you build your own image), but can be created if need be.\
+This directory may not exist by default (if you build your own image), but can be created if need be.\
 In some pre-made images this directory may actually be symlinked to a more accessible destination for end-user.\
-On Pi it would be in `_tiny-radioCD` directory at root of SD card in FAT32 partition, so that it can be easily edited before boot with a SD card reader on a PC.
+On Pi it would be in `_tiny-radioCD` directory at root of SD card in FAT32 partition, so that it can be easily edited before boot, with a SD-card reader on a PC.
 
 This directory may contain:
 - [`tiny-radioCD.conf`](https://github.com/macmpi/tiny-radioCD/blob/master/tiny-radioCD.conf) file to setup wifi network, and pair Bluettooh devices
@@ -30,12 +30,12 @@ Settings in this file survive Updates: no need to re-apply after an Update.
 
 ## Other customization files
 Those files may be added within the same folder as where tiny-radioCD.conf resides.\
-Their settings may be replaced by Updates, so you may want to set them again.
+Thses settings may be replaced by Updates, so you may want to set them again after each update.
 
 #### Custom Playlist
-You may add some own custom .m3u playlists. Only Radios.m3u playlist may be reset after Update.
+You may add some own custom .m3u playlists. Only Radios.m3u playlist is reset to default after Update.
 
-#### Custom Remote key mapping
+#### Custom Remote keys mapping
 You may change your bluetooth remote key mapping to your preference.\
 File must be named `Remotes.map` and respect [acpi.map](https://github.com/macmpi/tiny-radioCD/blob/master/etc/acpi.map) format. You may change **XXXX** part of `"KEY_XXXX"` strings to fit your liking and link to action
 named at the end of the same line.
