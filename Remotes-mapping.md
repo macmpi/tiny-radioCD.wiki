@@ -9,4 +9,5 @@ _"EV_KEY" 0x01 **"KEY_UP" 103** 1 **"EJECT"**_\
 could be remapped as:\
 _"EV_KEY" 0x01 **"KEY_DOWN" 108** 1 **"SWAP_PLAYLISTS"**_
 
+List of possible keycodes can be found [here](https://github.com/torvalds/linux/blob/master/include/uapi/linux/input-event-codes.h), and/or observed by installing and running `evtest` under console/ssh while using your remote or keyboard.\
 List of implemented actions can be checked in original file (last column), and in [acpid.conf](https://github.com/macmpi/tiny-radioCD/blob/master/etc/acpid.conf).
