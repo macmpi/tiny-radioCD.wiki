@@ -3,4 +3,10 @@ This mapping also applies to connected keyboards!\
 (mind if you connect under console: up/down keys may do extra things than repeating last shell commands...)
 
 You may customize keys mapping by generating a **Remotes.map** file following same format, and feeding it into easy-setup.\
-List of implemented actions are visible in original file and in [acpid.conf](https://github.com/macmpi/tiny-radioCD/blob/master/etc/acpid.conf).
+
+You may change **XXXX** part of "KEY_**XXXX**" string & following corresponding **numeric code**, to fit your liking, and link it to **action** named at the end of the same line (last column). For example:\
+_"EV_KEY" 0x01 **"KEY_UP" 103** 1 **"EJECT"**_\
+could be remapped as:\
+_"EV_KEY" 0x01 **"KEY_DOWN" 108** 1 **"SWAP_PLAYLISTS"**_
+
+List of implemented actions can be checked in original file (last column), and in [acpid.conf](https://github.com/macmpi/tiny-radioCD/blob/master/etc/acpid.conf).
