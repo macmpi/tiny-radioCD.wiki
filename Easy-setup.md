@@ -37,8 +37,7 @@ You may add some own custom .m3u playlists. Only Radios.m3u playlist is reset to
 
 #### Custom Remote keys mapping
 You may change your bluetooth remote key mapping to your preference.\
-File must be named `Remotes.map` and respect [acpi.map](https://github.com/macmpi/tiny-radioCD/blob/master/etc/acpi.map) format. You may change **XXXX** part of `"KEY_XXXX"` strings to fit your liking and link to action
-named at the end of the same line.
+File must be named `Remotes.map` and respect [acpi.map](https://github.com/macmpi/tiny-radioCD/blob/master/etc/acpi.map) format. Check details in [Remotes mapping](https://github.com/macmpi/tiny-radioCD/wiki/Remotes-mapping) section.
 
 #### Custom system tones
 Change system tones with preferred .mp3 files (less then 3 sec).\
