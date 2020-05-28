@@ -6,7 +6,7 @@ Please check [easy-setup](https://github.com/macmpi/tiny-radioCD/wiki/Easy-setup
 You may also pair with bluetooth remotes, or connect a keyboard.
 
 ## Basic operations:
-Once paired, **tiny-radioCD** will either play inserted AudioCD or pre-defined web Radios at startup (if network is available).\
+Once setup, **tiny-radioCD** will either play inserted AudioCD or pre-defined web Radios at startup (if network is available).\
 **Play/Pause, Next, Previous** keys will naturally operate the player as expected.\
 CD will always take precedence: inserting a new CD will start playing it in sequence.\
 **tiny-radioCD** will loop playlists by default.
@@ -28,7 +28,7 @@ Hitting **Play/Pause** and then quickly **Previous** (in less than 1 second) wil
 
 ## Advanced operations:
 Other functions may be available with Bluetooth remote control (Switch playlists, restart playlist, Shuffle, Restart, Update,...).\
-Check remote mapping, or adjust it to your own preference.
+Check [remote mapping](https://github.com/macmpi/tiny-radioCD/wiki/Remotes-mapping), or adjust it to your own preference.
 
 ## Operating with a mpc client:
 If connected to a LAN network (see [easy-setup](https://github.com/macmpi/tiny-radioCD/wiki/Easy-setup)) you may use a mpc client application from your phone, tablet, PC.\
