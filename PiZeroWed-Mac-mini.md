@@ -12,7 +12,7 @@ We just need:
 - **PATA to USB board** to convert DVD drive interface to USB (or slim SATA to USB depending on your drive)
 - **USB OTG Y cable** to connect PI with the now-USB DVD drive, and power source
 - 2 pairs of wires to refactor Power ON/OFF button (green), and unit's front activity LED (red/black)
-- a decent **2.1A/5v power source** with micro USB cable (cable must be capable to draw over 2A !...)
+- a decent **2.1A/5v power source** with micro USB cable (cable must be capable to carry over 2A for CD drive operations!...)
 \
 \
 \
